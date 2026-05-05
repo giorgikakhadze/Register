@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="login" id="logInContainer">
+        <label for="name">Name:</label>
+        <input type="text" name="username" id="username" placeholder="ჩაწერეთ თქვენი სახელი" required>
+        <label for="password">Password:</label>
+        <input type="password" name="userpass" id="userpass" placeholder="ჩაწერეთ თქვენი პაროლი" required>
+        <div class="checkbox">
+        <input type="checkbox" name="checkbox" id="checkbox">
+        <label for="checkbox">Do you want to save it?</label>
+        </div>
+         <input type="submit" value="submit" class="submit" onclick="logIn()">
+        <p>you don't have an account?<a href="#" id="registerLink">register</a></p>
+    </form>
+    <form class="login hidden" id="registerContainer">
+        <label for="name">Name:</label>
+        <input type="text" name="username" id="username" placeholder="ჩაწერეთ თქვენი სახელი" required>
+        <label for="lastName">Lastname:</label>
+        <input type="text" name="lastname" id="lastname" placeholder="ჩაწერეთ თქვენი გვარი" required>
+        <label for="password">Password:</label>
+        <input type="password" name="userpass" id="userpass" placeholder="ჩაწერეთ თქვენი პაროლი" required>
+        <label for="email">Emali:</label>
+        <input type="email" name="email" id="email" placeholder="ჩაწერეთ თქვენი ემაილი" required>
+        <div class="checkbox">
+        <input type="checkbox" name="checkbox" id="checkbox">
+        <label for="checkbox">Do you want to save it?</label>
+        </div>
+         <input type="submit" value="submit" class="submit">
+        <p>you have an account?<a href="#" id="logInLink">LogIn</a></p>
+    </form>
+
+    <script src="index.js"></script>
+</body>
+</html>
